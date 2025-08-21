@@ -1,0 +1,5 @@
+1. umask
+2. ls -l
+3. chmod
+4. chown
+5. chgrp

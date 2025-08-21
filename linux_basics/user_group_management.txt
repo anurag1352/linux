@@ -1,0 +1,10 @@
+1. sudo
+2. useradd -m
+3. passwd
+4. su (switch user)
+5. userdel
+6. groupadd
+7. gpasswd -a, -M
+8 groupdel
+9. cat /etc/passwd (for users)
+10. cat /etc/group (for group)

@@ -1,0 +1,5 @@
+1. zip , zip -r
+2. unzip
+3. tar , -c(create) , -x(extrect), -t (list), -v(verbose), -f(file), -z(gzip)
+4. gzip
+5. gunzip

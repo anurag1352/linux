@@ -1,0 +1,10 @@
+1. uname
+2. uptime
+3. date
+4. who , whoami
+5. which
+6. id
+7. shutdown
+8. sudo
+9. reboot
+10. apt

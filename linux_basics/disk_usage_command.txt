@@ -1,0 +1,15 @@
+df(DISK FREE)
+
+1. df
+2. df -h    # human readable (MB/GB me)
+3. df -Th   # filesystem type ke sath
+4. df -i    # inode usage check karne ke liye
+
+du(DISK USAGE FILE/DIRECTORY)
+
+5. du filename.txt        # ek file ka size
+6. du -sh /home/user      # ek folder ka total size (human readable)
+7. du -sh *               # current directory ke sabhi items ka size
+8. du -ah /var/log        # sabhi files + subdirs ka size
+9. du -csh *              # total summary ke sath
+

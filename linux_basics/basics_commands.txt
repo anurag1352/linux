@@ -1,0 +1,25 @@
+1. ls , ls -l
+2. cd 
+3. pwd
+4. touch
+5. echo 
+5. cat, zcat
+6. mkdir
+7. rm , rm -r
+8. rmdir
+9. head
+10. tail , tail -f
+11. less
+12. more
+13. cp , cp -r
+14. mv
+15. wc
+16. vi , vim , nano
+17. ln (hardlink)
+18. ln -s (softlink)
+19. cut -b
+20. tee
+21. sort
+22. clear
+23. history
+24. diff
