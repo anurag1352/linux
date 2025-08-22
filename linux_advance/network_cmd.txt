@@ -1,0 +1,22 @@
+1. ifconfig (ip is update version work is same.)
+2. ip
+3. ping
+4. traceroute
+5. tracepath
+6. mtr (ping + tracepath)
+7. netstat
+8. ss (netstat update version work is same)
+9. telnet
+10. hostname
+11. iwconfig
+12. dig
+13. arp
+14. ifplugstatus
+15.nc
+16. nslookup
+17. curl
+18. wget
+19. watch
+20. route
+21. nmap
+
