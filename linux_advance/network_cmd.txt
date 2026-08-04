@@ -19,4 +19,6 @@
 19. watch
 20. route
 21. nmap
+22. fastfetch
+23. btop
 
